@@ -1,0 +1,11 @@
+{
+  "ridge": {
+    "alpha": 100.0
+  },
+  "lgbm": {
+    "n_estimators": 1000,
+    "num_leaves": 63,
+    "learning_rate": 0.05,
+    "min_child_samples": 100
+  }
+}

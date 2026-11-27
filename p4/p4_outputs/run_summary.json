@@ -1,0 +1,18 @@
+{
+  "status": "P4 independent numerical analysis completed",
+  "days": 6148,
+  "intervals_per_day": 48,
+  "principal_components": 5,
+  "retained_variance_percent": 96.24244665482549,
+  "selected_k": 2,
+  "training_cluster_counts": {
+    "0": 794,
+    "1": 667
+  },
+  "threshold": 0.37162123889720555,
+  "alarms": 62,
+  "first_signal_day": "2015-01-05",
+  "prediction_comparison": "Pending: teammates' frozen predictions were not supplied",
+  "output_directory": "C:\\Users\\12847\\Desktop\\9417pro\\comp9417_project_kit\\p4_outputs",
+  "dataset_sha256": "c13711002906140eaf7cc67c1ce17a49facd359cf3d1a84722aaa3ccd647752c"
+}

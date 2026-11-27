@@ -1,0 +1,15 @@
+model,window,balacc,gain_vs_baseline
+lgbm,1 year,80.65,4.86
+lgbm,2 years,81.11,5.32
+lgbm,3 years,81.3,5.51
+lgbm,5 years,80.66,4.87
+lgbm,all data (2010-),80.58,4.79
+lgbm,"all data, half-life 1 year",81.22,5.43
+lgbm,"all data, half-life 2 years",81.28,5.49
+logreg,1 year,80.0,4.21
+logreg,2 years,79.97,4.18
+logreg,3 years,80.02,4.23
+logreg,5 years,79.74,3.95
+logreg,all data (2010-),78.63,2.84
+logreg,"all data, half-life 1 year",79.98,4.19
+logreg,"all data, half-life 2 years",79.82,4.03

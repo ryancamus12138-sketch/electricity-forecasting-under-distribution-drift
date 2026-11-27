@@ -1,0 +1,11 @@
+model,dropped,n_features,val_mape_2014,change_vs_all
+lgbm,all features,29,1.989,0.0
+lgbm,lagged demand,22,6.412,4.423
+lgbm,weather (D+1),16,2.702,0.713
+lgbm,calendar,20,3.415,1.426
+lgbm,holidays only,26,2.214,0.224
+ridge,all features,29,3.216,0.0
+ridge,lagged demand,22,7.918,4.702
+ridge,weather (D+1),16,3.321,0.104
+ridge,calendar,20,3.929,0.713
+ridge,holidays only,26,3.366,0.15

@@ -1,0 +1,13 @@
+{
+  "model": "lgbm",
+  "window_years": 2,
+  "train_until": "2026-10-31",
+  "params": {
+    "n_estimators": 1000,
+    "num_leaves": 63,
+    "learning_rate": 0.05,
+    "min_child_samples": 100
+  },
+  "seed": 0,
+  "how": "p2_api.fit(df.loc[start - 10 days:], 'lgbm', train_start=start) with start = 2026-10-31 - window_years + 1 day; predict with p2_api.predict_day"
+}

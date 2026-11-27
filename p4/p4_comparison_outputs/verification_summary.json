@@ -1,0 +1,14 @@
+{
+  "tests_run": 11,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "checks": [
+    "Official harness metrics on every simulated prediction for all eight task/model combinations",
+    "Official baselines at four dates including midnight/year boundary and final dataset day",
+    "Price equality edge case with strict greater-than threshold",
+    "Reject off-grid times, missing/duplicate rows, false truth, wrong baselines and wrong split labels",
+    "Separate 2014 validation and task-scoped identical model names",
+    "All 142 simulation months complete; 61 complete before/after alarm windows per model"
+  ]
+}

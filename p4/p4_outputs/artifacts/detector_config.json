@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "target_region": "NSW",
+  "market_time": "AEST, UTC+10, no daylight saving",
+  "timestamp_convention": "Interval end; market day = (timestamp - 30 minutes).date",
+  "profile": "48 NSW demand values, divided by that day's mean",
+  "fit_period": [
+    "2010-01-01",
+    "2013-12-31"
+  ],
+  "calibration_period": [
+    "2014-01-01",
+    "2014-12-31"
+  ],
+  "simulation_period": [
+    "2015-01-01",
+    "2026-10-31"
+  ],
+  "pca_variance_target": 0.95,
+  "pca_components": 5,
+  "retained_variance_ratio": 0.9624244665482549,
+  "k": 2,
+  "k_candidates": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "kmeans_random_state": 42,
+  "kmeans_n_init": 20,
+  "distance": "Euclidean nearest-center distance in unwhitened retained PCA space",
+  "window_days": 7,
+  "threshold_quantile": 0.99,
+  "threshold": 0.37162123889720555,
+  "consecutive_days": 3,
+  "alarm_rule": "One alarm on day 3 of each uninterrupted above-threshold run; reset on a day at or below threshold",
+  "signal_availability": "After the end of market day D; earliest affected forecast is D+1",
+  "state_start_day": "2014-12-31",
+  "initial_distances": [
+    0.29601753921078855,
+    0.21500548096851282,
+    0.22459983204090692,
+    0.2921775888182674,
+    0.4047535336838484,
+    0.21417596667066008
+  ],
+  "cluster_names": {
+    "0": "Evening-peak",
+    "1": "Daytime-plateau"
+  },
+  "python_version": "3.11.9",
+  "numpy_version": "2.4.6",
+  "pandas_version": "3.1.0",
+  "sklearn_version": "1.9.1",
+  "dataset_sha256": "c13711002906140eaf7cc67c1ce17a49facd359cf3d1a84722aaa3ccd647752c"
+}

@@ -1,0 +1,7 @@
+model,after_spike_day,n_days,class1_share,acc,balacc
+baseline_yesterday,False,4197,44.54,73.4,73.13
+baseline_yesterday,True,125,10.1,87.62,63.45
+lgbm,False,4197,44.54,77.1,75.74
+lgbm,True,125,10.1,90.88,59.26
+logreg,False,4197,44.54,75.53,74.86
+logreg,True,125,10.1,84.18,61.91

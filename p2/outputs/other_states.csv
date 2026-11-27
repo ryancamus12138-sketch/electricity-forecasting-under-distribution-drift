@@ -1,0 +1,5 @@
+model,features,val_mape_2014,change_vs_nsw_only
+lgbm,NSW only (29),1.989,0.0
+lgbm,+ VIC/QLD demand (33),1.943,-0.046
+ridge,NSW only (29),3.216,0.0
+ridge,+ VIC/QLD demand (33),3.124,-0.092

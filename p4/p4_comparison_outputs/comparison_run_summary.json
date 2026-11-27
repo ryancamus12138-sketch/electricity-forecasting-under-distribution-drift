@@ -1,0 +1,60 @@
+{
+  "status": "P2/P3 comparison complete; both files passed strict validation",
+  "simulation_period": [
+    "2015-01-01",
+    "2026-10-31"
+  ],
+  "models_by_task": {
+    "demand": [
+      "baseline_lastweek",
+      "baseline_yesterday",
+      "lgbm",
+      "ridge"
+    ],
+    "price": [
+      "baseline_lastweek",
+      "baseline_yesterday",
+      "lgbm",
+      "logreg"
+    ]
+  },
+  "simulation_days_per_model": 4322,
+  "simulation_intervals_per_model": 207456,
+  "months_per_model": 142,
+  "input_alarms": 62,
+  "alarm_comparison_window_days": 7,
+  "dataset_sha256": "c13711002906140eaf7cc67c1ce17a49facd359cf3d1a84722aaa3ccd647752c",
+  "prediction_sources": [
+    {
+      "file": "p2_frozen_predictions.parquet",
+      "sha256": "a39e5c7dc90ce31ab8394028e471bfa843486d86978e9f7e157a4fb53f01d48e",
+      "rows": 899904,
+      "training_provenance": "Provided as frozen; fit cutoff is not embedded in the supplied files."
+    },
+    {
+      "file": "p3_frozen_predictions.parquet",
+      "sha256": "89b49d21cd61d71e67d4249d7c18568923f4f6bfbe32763c1764d756128d8653",
+      "rows": 899904,
+      "training_provenance": "Provided as frozen; fit cutoff is not embedded in the supplied files."
+    }
+  ],
+  "p4_reference_config_sha256": "786a2d3cf7cb6743f93a50aba4fbecdef76ee8fde703836ed72c11ca34a02437",
+  "p4_daily_results_sha256": "733c92c144b338a12696c28ff36e9a3fa06076ec1cb21c232edc1e166dc0e4a4",
+  "versions": {
+    "python": "3.11.9",
+    "numpy": "2.4.6",
+    "pandas": "3.1.0"
+  },
+  "limits": [
+    "No forecasting model, PCA, clustering or detector was fitted or updated.",
+    "2014 validation is reported separately and excluded from simulation comparisons.",
+    "Model names are scoped by task; unused all-null target columns are ignored.",
+    "Correlation and alarm-window comparisons are descriptive, not causal or independent tests.",
+    "Calendar-month demeaning removes recurring monthly means, not trends or weather confounding.",
+    "Alarm windows may overlap; incomplete windows are excluded from the alarm summary.",
+    "Error is MAPE for demand and 100 minus accuracy for price; positive changes mean worse errors.",
+    "Input signals do not authorize more than six deployed replacements per task/model/strategy.",
+    "Training cutoffs and frozen training behaviour still require teammates' provenance confirmation.",
+    "Confidence intervals, error-based detection and adaptation remain P5's work."
+  ]
+}

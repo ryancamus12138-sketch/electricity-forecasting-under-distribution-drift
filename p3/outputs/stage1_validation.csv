@@ -1,0 +1,5 @@
+model,val_acc,val_balacc,params
+baseline_yesterday,73.9,73.99,
+baseline_lastweek,74.25,74.28,
+logreg,79.75,79.78,"{'C': 0.01, 'class_weight': None}"
+lgbm,81.83,81.86,"{'n_estimators': 500, 'num_leaves': 63, 'learning_rate': 0.03, 'min_child_samples': 200, 'class_weight': 'balanced'}"

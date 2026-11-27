@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+*.csv
+!p3/outputs/*.csv
+p3/outputs/price_predictions_frozen.parquet
+!p2/outputs/*.csv
+.DS_Store
+submission.zip

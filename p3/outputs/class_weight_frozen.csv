@@ -1,0 +1,5 @@
+model,class_weight,balacc,acc,recall_0,recall_1,pred1_share
+lgbm,balanced,75.84,77.5,88.74,62.94,33.77
+lgbm,None,75.25,77.12,89.76,60.74,32.23
+logreg,None,74.95,75.78,81.36,68.54,40.37
+logreg,balanced,75.31,75.9,79.84,70.79,42.21
